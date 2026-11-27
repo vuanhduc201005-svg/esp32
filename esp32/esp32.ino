@@ -12,7 +12,7 @@
 const char* WIFI_SSID = "Galaxy A15 78E1";
 const char* WIFI_PASS = "88888888";
 
-const char* SERVER_URL = "https://characters-praise-displaying-mit.trycloudflare.com/api/devices/temperature";
+const char* SERVER_URL = "https://col-signing-cooperation-reduced.trycloudflare.com/api/devices/temperature";
 const char* API_KEY = "fish-secret-123";
 
 // ==================== GPIO PIN ====================
@@ -50,7 +50,9 @@ const byte AUTHORIZED_UIDS[][4] = {
     {0x01, 0x02, 0x03, 0x04},
     {0x11, 0xDA, 0x42, 0x02},
     {0xC6, 0x8F, 0xB2, 0xE3},
-    {0xC0, 0x9C, 0xB6, 0x5C}
+    {0xC0, 0x9C, 0xB6, 0x5C},
+    {0x79, 0x67, 0xB6, 0xE6},
+    {0x6B, 0xF3, 0xB1, 0xE9}
 };
 const int AUTHORIZED_COUNT = sizeof(AUTHORIZED_UIDS) / sizeof(AUTHORIZED_UIDS[0]);
 
