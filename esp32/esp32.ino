@@ -12,19 +12,19 @@
 const char* WIFI_SSID = "Galaxy A15 78E1";
 const char* WIFI_PASS = "88888888";
 
-const char* SERVER_URL = "https://col-signing-cooperation-reduced.trycloudflare.com/api/devices/temperature";
+const char* SERVER_URL = "https://clearing-rod-rendering-champion.trycloudflare.com/api/devices/temperature";
 const char* API_KEY = "fish-secret-123";
 
 // ==================== GPIO PIN ====================
 const int ONE_WIRE_PIN = 4;
-const int SERVO_PIN = 25;
+const int SERVO_PIN = 13;
 
 // ==================== [RFID] CHAN RC522 - THEM MOI ====================
-const int RFID_SCK_PIN = 21;
-const int RFID_MISO_PIN = 18;
-const int RFID_MOSI_PIN = 19;
-const int RFID_SS_PIN = 22;   // SDA / SS
-const int RFID_RST_PIN = 5;
+const int RFID_SCK_PIN = 14;
+const int RFID_MISO_PIN = 25;
+const int RFID_MOSI_PIN = 12;
+const int RFID_SS_PIN = 5;   // SDA / SS
+const int RFID_RST_PIN = 27;
 
 // ==================== OBJECTS & VARS ====================
 OneWire oneWire(ONE_WIRE_PIN);
